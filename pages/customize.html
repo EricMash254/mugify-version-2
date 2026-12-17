@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Custom Mug Studio — Mugify</title>
+  <link rel="stylesheet" href="../css/variables.css" />
+  <link rel="stylesheet" href="../css/reset.css" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/responsive.css" />
+</head>
+<body>
+
+  <!-- Top Announcement Bar -->
+  <div class="top-bar">
+    <p>Free 24-Hour Digital Proofing on Custom Designer Briefs • Nationwide Delivery in Kenya</p>
+  </div>
+
+  <!-- Navigation Bar -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="../index.html" class="brand-logo">mugify<span>.</span></a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="vessels.html">Shop Vessels</a></li>
+          <li><a href="customize.html" class="active-nav">Upload or Design</a></li>
+          <li><a href="../index.html#corporate">Bulk &amp; Corporate</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="login.html" class="btn-login" id="login-btn">Log In</a>
+        <button class="cart-trigger" id="cart-open-btn" aria-label="Open shopping cart">
+          Cart (<span id="cart-count">0</span>)
+        </button>
+        <button
+          class="mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-nav-drawer"
+        >
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav-drawer" id="mobile-nav-drawer" aria-label="Mobile Navigation">
+      <ul>
+        <li><a href="vessels.html" class="mobile-nav-link">Shop Vessels</a></li>
+        <li><a href="customize.html" class="mobile-nav-link">Upload or Design</a></li>
+        <li><a href="../index.html#corporate" class="mobile-nav-link">Bulk &amp; Corporate</a></li>
+        <li class="mobile-nav-divider"></li>
+        <li><a href="login.html" class="mobile-nav-link mobile-login-link">Log In / Track Proofs</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main Studio Workspace -->
+  <main class="studio-main">
+    <section class="studio-section">
+      <div class="container">
+        <div class="studio-breadcrumb">
+          <a href="vessels.html">← Back to All Vessels</a>
+        </div>
+
+        <div class="studio-grid">
+          <!-- LEFT COLUMN: Flat Wrap-Around Print Canvas -->
+          <div class="studio-preview-card">
+            <div class="preview-header">
+              <span class="vessel-badge" id="studio-badge" style="position: static;">Most Popular</span>
+              <span class="preview-mode-pill" id="preview-mode-pill">Path A: Flat Wrap Template</span>
+            </div>
+
+            <!-- Flat Wrap Blueprint -->
+            <div class="wrap-blueprint">
+              <div class="wrap-canvas" id="wrap-canvas" aria-label="Mug wrap-around print area">
+                <!-- Vertical Guide Lines -->
+                <div class="wrap-guide guide-left" aria-hidden="true"></div>
+                <div class="wrap-guide guide-center" aria-hidden="true"></div>
+                <div class="wrap-guide guide-right" aria-hidden="true"></div>
+
+                <!-- Empty State Hint -->
+                <div class="wrap-empty-hint" id="wrap-empty-hint">
+                  <strong>Full Mug Wrap Print Area</strong>
+                  <span>Upload artwork to place on the left side, right side, or center. Drag to reposition.</span>
+                </div>
+
+                <!-- Proof Mode Banner (Path B) -->
+                <div class="proof-stage-badge" id="proof-stage-badge" hidden>
+                    <strong>24-Hour Digital Proof</strong>
+                    <span>Our designer will mock up both sides of your mug &amp; send it on WhatsApp for approval before printing.</span>
+                </div>
+              </div>
+
+              <!-- Orientation Indicators Below the Wrap Area -->
+              <div class="wrap-orientation-row" aria-hidden="true">
+                <!-- Left Side (Handle on Left) -->
+                <div class="orientation-col">
+                  <div class="orientation-stem"></div>
+                  <svg class="mug-icon" viewBox="0 0 64 56" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <path d="M22 14 C10 14, 10 42, 22 42" stroke-linecap="round" />
+                    <path d="M22 18 C15 18, 15 38, 22 38" stroke-linecap="round" />
+                    <rect x="22" y="10" width="32" height="38" rx="3" fill="#FFFFFF" />
+                  </svg>
+                  <span class="orientation-label">Left Side</span>
+                </div>
+
+                <!-- Center of Mug -->
+                <div class="orientation-col">
+                  <div class="orientation-stem stem-center"></div>
+                  <span class="orientation-center-text">Center of mug</span>
+                </div>
+
+                <!-- Right Side (Handle on Right) -->
+                <div class="orientation-col">
+                  <div class="orientation-stem"></div>
+                  <svg class="mug-icon" viewBox="0 0 64 56" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <path d="M42 14 C54 14, 54 42, 42 42" stroke-linecap="round" />
+                    <path d="M42 18 C49 18, 49 38, 42 38" stroke-linecap="round" />
+                    <rect x="10" y="10" width="32" height="38" rx="3" fill="#FFFFFF" />
+                  </svg>
+                  <span class="orientation-label">Right Side</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Selected Vessel Meta -->
+            <div class="preview-vessel-meta">
+              <div>
+                <h2 id="studio-vessel-name">11oz Classic White Ceramic</h2>
+                <p id="studio-vessel-specs">325 ml (11 oz) • High-Gloss White Sublimation Coat</p>
+              </div>
+              <div class="studio-unit-price" id="studio-unit-price">KES 500</div>
+            </div>
+          </div>
+
+          <!-- RIGHT COLUMN: Studio Configurator -->
+          <div class="studio-config-card">
+            <h1>Customize Your Mug</h1>
+            <p class="studio-subtitle">Pick your vessel, then place artwork on either side of the wrap template or send a designer brief.</p>
+
+            <!-- Vessel Switcher -->
+            <div class="form-group">
+              <label for="vessel-select">1. Select Mug Vessel</label>
+              <select id="vessel-select" class="form-control"></select>
+            </div>
+
+            <!-- Dual-Path Mode Switcher -->
+            <div class="studio-tabs" role="tablist" aria-label="Customization path">
+              <button type="button" class="studio-tab active" data-mode="upload" role="tab" aria-selected="true">
+                Path A: Upload Ready Art
+              </button>
+              <button type="button" class="studio-tab" data-mode="design" role="tab" aria-selected="false">
+                Path B: Design For Me
+              </button>
+            </div>
+
+            <!-- PATH A: Print-Ready Upload Form -->
+            <form id="upload-form" class="studio-panel" novalidate>
+              <!-- Quick Placement Buttons -->
+              <div class="form-group">
+                <label>2. Place Artwork On:</label>
+                <div class="placement-pills" role="group" aria-label="Artwork placement">
+                  <button type="button" class="placement-pill active" data-slot="left">Left Side</button>
+                  <button type="button" class="placement-pill" data-slot="center">Center</button>
+                  <button type="button" class="placement-pill" data-slot="right">Right Side</button>
+                  <button type="button" class="placement-pill" data-slot="full">Full Wrap</button>
+                </div>
+              </div>
+
+              <div class="dropzone" id="art-dropzone">
+                <input type="file" id="art-file-input" accept="image/png,image/jpeg,application/pdf" hidden />
+                <div class="dropzone-content">
+                  <span class="dropzone-icon">⬆</span>
+                  <strong>Click to upload PNG, JPG, or PDF</strong>
+                  <span>Upload separate files for the Left and Right sides if needed</span>
+                </div>
+              </div>
+
+              <div class="uploaded-list" id="uploaded-list"></div>
+
+              <div class="form-group" style="margin-top: 1.15rem;">
+                <label for="canva-link-input">Or paste a Canva / Drive share link (optional)</label>
+                <input
+                  type="url"
+                  id="canva-link-input"
+                  class="form-control"
+                  placeholder="https://www.canva.com/design/..."
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="upload-notes">Placement / Print Notes (optional)</label>
+                <textarea
+                  id="upload-notes"
+                  class="form-control textarea-control"
+                  rows="2"
+                  placeholder="e.g., Logo on left side, name on right side..."
+                ></textarea>
+              </div>
+            </form>
+
+            <!-- PATH B: Custom Designer Brief Form -->
+            <form id="design-form" class="studio-panel" hidden novalidate>
+              <div class="form-group">
+                <label for="brief-occasion">Occasion / Purpose</label>
+                <select id="brief-occasion" class="form-control">
+                  <option value="Birthday / Gift">Birthday / Gift</option>
+                  <option value="Corporate / Team Branding">Corporate / Team Branding</option>
+                  <option value="Couples / Anniversary">Couples / Anniversary</option>
+                  <option value="Personal Daily Mug">Personal Daily Mug</option>
+                  <option value="Event / Merch">Event / Merch</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="brief-left">Left Side Idea (text / photo / logo)</label>
+                <input type="text" id="brief-left" class="form-control" placeholder="e.g., Company logo or portrait photo" />
+              </div>
+
+              <div class="form-group">
+                <label for="brief-right">Right Side Idea (text / quote / name)</label>
+                <input type="text" id="brief-right" class="form-control" placeholder="e.g., Name or short quote" />
+              </div>
+
+              <div class="form-group">
+                <label for="brief-vibe">Color Palette &amp; Style Brief</label>
+                <textarea
+                  id="brief-vibe"
+                  class="form-control textarea-control"
+                  rows="2"
+                  placeholder="Minimalist serif, terracotta accents, floral border..."
+                ></textarea>
+              </div>
+
+              <div class="form-group">
+                <label for="brief-file-input">Upload Logos, Photos or Inspiration (optional)</label>
+                <div class="dropzone" id="brief-dropzone">
+                    <input
+                    type="file"
+                    id="brief-file-input"
+                    accept="image/*,.pdf,.svg,.ai,.eps"
+                    multiple
+                    hidden
+                    />
+                    <div class="dropzone-content">
+                    <span class="dropzone-icon">↑</span>
+                    <strong>Click or drag files here</strong>
+                    <span>PNG, JPG, PDF, or logo files — add multiple if needed</span>
+                    </div>
+                </div>
+                <div class="uploaded-list" id="brief-uploaded-list"></div>
+            </div>
+
+              <div class="form-group">
+                    <label for="brief-whatsapp">WhatsApp Number for 24-Hour Digital Proof</label>
+                    <input
+                        type="tel"
+                        id="brief-whatsapp"
+                        class="form-control"
+                        placeholder="+254 712 345 678"
+                        autocomplete="tel"
+                    />
+             </div>
+            </form>
+
+            <!-- Shared Quantity & Add to Cart Footer -->
+            <div class="studio-order-bar">
+              <div class="qty-picker" aria-label="Quantity">
+                <button type="button" id="qty-minus" aria-label="Decrease quantity">−</button>
+                <input type="number" id="qty-input" value="1" min="1" max="500" aria-label="Mug quantity" />
+                <button type="button" id="qty-plus" aria-label="Increase quantity">+</button>
+              </div>
+
+              <button type="button" class="btn btn-primary studio-add-btn" id="add-to-cart-btn">
+                Add to Cart — <span id="studio-total-price">KES 500</span>
+              </button>
+            </div>
+            <p class="studio-bulk-hint">Ordering 20+? Bulk rates apply automatically at checkout.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Slide-Out Shopping Cart Drawer -->
+  <div class="cart-backdrop" id="cart-backdrop" hidden></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping cart" aria-hidden="true">
+    <div class="cart-drawer-header">
+      <h3>Your Mugify Cart</h3>
+      <button type="button" class="cart-close-btn" id="cart-close-btn" aria-label="Close cart">×</button>
+    </div>
+    <div class="cart-items" id="cart-items"></div>
+    <div class="cart-drawer-footer">
+      <div class="cart-subtotal-row">
+        <span>Subtotal</span>
+        <strong id="cart-subtotal">KES 0</strong>
+      </div>
+      <a href="login.html" class="btn btn-primary" style="width: 100%; text-align: center;">
+        Proceed to Proof &amp; Checkout
+      </a>
+    </div>
+  </aside>
+
+  <script src="../js/products.js"></script>
+  <script src="../js/cart.js"></script>
+  <script src="../js/app.js"></script>
+  <script src="../js/customize.js"></script>
+</body>
+</html>

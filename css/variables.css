@@ -1,0 +1,29 @@
+/* Google Fonts Import: Editorial Serif + Clean Sans-Serif */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Fraunces:opsz,wght@9..144,400;9..144,600&display=swap');
+
+:root {
+  /* Color Palette */
+  --color-bg-primary: #FAF7F2;      /* Warm Alabaster */
+  --color-bg-secondary: #EFECE6;    /* Soft Sand */
+  --color-text-dark: #1E1B18;       /* Espresso Charcoal */
+  --color-text-muted: #5C554E;      /* Warm Taupe */
+  --color-text-light: #FAF7F2;      /* Off-White for overlays */
+  --color-accent: #C85A32;          /* Kiln Terracotta */
+  --color-accent-hover: #A84623;    /* Deep Terracotta */
+  --color-sage: #6E7D6B;            /* Matches the hero shirt tone */
+  --color-border: rgba(30, 27, 24, 0.12);
+
+  /* Typography */
+  --font-heading: 'Fraunces', Georgia, serif;
+  --font-body: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Spacing & Layout */
+  --container-max: 1240px;
+  --section-padding: 5rem 1.5rem;
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-pill: 999px;
+
+  /* Transitions */
+  --transition-smooth: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}

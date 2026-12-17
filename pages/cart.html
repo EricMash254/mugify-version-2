@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Cart &amp; Checkout — Mugify</title>
+  <link rel="stylesheet" href="../css/variables.css" />
+  <link rel="stylesheet" href="../css/reset.css" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/responsive.css" />
+</head>
+<body>
+
+  <!-- Top Announcement Bar -->
+  <div class="top-bar">
+    <p>Free 24-Hour Digital Proofing on Custom Designer Briefs • Nationwide Delivery in Kenya</p>
+  </div>
+
+  <!-- Navigation Bar -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="../index.html" class="brand-logo">mugify<span>.</span></a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="vessels.html">Shop Vessels</a></li>
+          <li><a href="customize.html">Upload or Design</a></li>
+          <li><a href="bulkorder.html">Bulk &amp; Corporate</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="login.html" class="btn-login" id="login-btn">Log In</a>
+        <a href="cart.html" class="cart-trigger active-nav" aria-label="View shopping cart">
+          Cart (<span id="cart-count">0</span>)
+        </a>
+        <button
+          class="mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-nav-drawer"
+        >
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav-drawer" id="mobile-nav-drawer" aria-label="Mobile Navigation">
+      <ul>
+        <li><a href="vessels.html" class="mobile-nav-link">Shop Vessels</a></li>
+        <li><a href="customize.html" class="mobile-nav-link">Upload or Design</a></li>
+        <li><a href="bulkorder.html" class="mobile-nav-link">Bulk &amp; Corporate</a></li>
+        <li><a href="cart.html" class="mobile-nav-link">Your Cart</a></li>
+        <li class="mobile-nav-divider"></li>
+        <li><a href="login.html" class="mobile-nav-link mobile-login-link">Log In / Create Account</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main Cart Workspace -->
+  <main class="cart-page-main">
+    <div class="container">
+      <div class="studio-breadcrumb">
+        <a href="customize.html">← Continue Customizing</a>
+      </div>
+
+      <div class="cart-page-header">
+        <h1>Your Cart</h1>
+        <p class="studio-subtitle">Review your custom mugs, choose delivery, and confirm your order via WhatsApp &amp; M-Pesa.</p>
+      </div>
+
+      <!-- Empty State -->
+      <section class="cart-empty-state" id="cart-empty-state" hidden>
+        <div class="cart-empty-card">
+          <span class="vessel-badge" style="position: static;">Empty Cart</span>
+          <h2>No mugs in your cart yet</h2>
+          <p>Pick a vessel and upload ready artwork or send a custom designer brief to get started.</p>
+          <div class="cart-empty-actions">
+            <a href="customize.html" class="btn btn-primary">Customize a Mug</a>
+            <a href="vessels.html" class="btn btn-outline">Browse Vessels</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Active Cart Grid -->
+      <section class="cart-page-grid" id="cart-page-content" hidden>
+        <!-- LEFT COLUMN: Cart Items + Delivery & M-Pesa Form -->
+        <div class="cart-left-col">
+          <div class="cart-panel">
+            <div class="cart-panel-head">
+              <h2>Order Items (<span id="cart-item-total-qty">0</span>)</h2>
+              <button type="button" class="link-btn" id="clear-cart-btn">Clear Cart</button>
+            </div>
+            <div class="cart-page-items" id="cart-page-items"></div>
+          </div>
+
+          <div class="cart-panel">
+            <h2>Delivery &amp; Contact Details</h2>
+            <p class="studio-subtitle">We send digital proofs and order confirmations directly to your WhatsApp.</p>
+
+            <form id="checkout-form" autocomplete="on">
+              <div class="bulk-form-row">
+                <div class="form-group">
+                  <label for="checkout-name">Full Name</label>
+                  <input type="text" id="checkout-name" class="form-control" placeholder="e.g., Wanjiku Mwangi" required />
+                </div>
+                <div class="form-group">
+                  <label for="checkout-whatsapp">WhatsApp Number</label>
+                  <input type="tel" id="checkout-whatsapp" class="form-control" placeholder="+254 712 345 678" required />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label>Delivery Method</label>
+                <div class="delivery-options">
+                  <label class="delivery-option active">
+                    <input type="radio" name="delivery" value="nairobi" data-fee="300" checked />
+                    <div>
+                      <strong>Nairobi Rider Delivery</strong>
+                      <span>Same/next-day within Nairobi &amp; environs</span>
+                    </div>
+                    <span class="delivery-price">KES 300</span>
+                  </label>
+
+                  <label class="delivery-option">
+                    <input type="radio" name="delivery" value="upcountry" data-fee="450" />
+                    <div>
+                      <strong>Upcountry Courier</strong>
+                      <span>G4S / Wells Fargo parcel nationwide</span>
+                    </div>
+                    <span class="delivery-price">KES 450</span>
+                  </label>
+
+                  <label class="delivery-option">
+                    <input type="radio" name="delivery" value="pickup" data-fee="0" />
+                    <div>
+                      <strong>Studio Pickup</strong>
+                      <span>Collect in Nairobi once printing is done</span>
+                    </div>
+                    <span class="delivery-price">Free</span>
+                  </label>
+                </div>
+              </div>
+
+              <div class="form-group" id="delivery-address-group">
+                <label for="checkout-location">Delivery Estate / Town / Building</label>
+                <input
+                  type="text"
+                  id="checkout-location"
+                  class="form-control"
+                  placeholder="e.g., Lang'ata, South C, Westlands..."
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="checkout-notes">Order Notes (optional)</label>
+                <textarea
+                  id="checkout-notes"
+                  class="form-control textarea-control"
+                  rows="2"
+                  placeholder="Gift box request, preferred delivery time, etc."
+                ></textarea>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <!-- RIGHT COLUMN: Sticky Order Summary & M-Pesa Checkout -->
+        <aside class="cart-summary-card">
+          <span class="preview-mode-pill">Order Summary</span>
+
+          <div class="summary-rows" style="margin-top: 1.15rem;">
+            <div class="summary-row">
+              <span>Items Subtotal</span>
+              <strong id="page-subtotal">KES 0</strong>
+            </div>
+            <div class="summary-row" id="page-discount-row" hidden>
+              <span>Bulk Discount (<span id="page-discount-pct">0%</span>)</span>
+              <span class="discount-pill" id="page-discount-amt">− KES 0</span>
+            </div>
+            <div class="summary-row">
+              <span>Delivery</span>
+              <strong id="page-delivery-fee">KES 300</strong>
+            </div>
+          </div>
+
+          <div class="summary-total">
+            <span>Total</span>
+            <strong id="page-total">KES 0</strong>
+          </div>
+
+          <div class="mpesa-box">
+            <strong>Pay via M-Pesa</strong>
+            <p>Confirm your order on WhatsApp below to receive your <b>M-Pesa Till / STK Push</b> prompt and 24-hour proof preview before printing begins.</p>
+          </div>
+
+          <button type="submit" form="checkout-form" class="btn btn-primary" style="width: 100%;" id="place-order-btn">
+            Place Order on WhatsApp
+          </button>
+
+          <p class="auth-message" id="checkout-feedback" hidden style="margin-top: 0.9rem;"></p>
+
+          <ul class="bulk-assurances">
+            <li>24-hour digital proof sent before print</li>
+            <li>Dishwasher-safe sublimation finish</li>
+            <li>Bulk discounts auto-applied at 20+ mugs</li>
+          </ul>
+        </aside>
+      </section>
+    </div>
+  </main>
+
+  <script src="../js/products.js"></script>
+  <script src="../js/cart.js"></script>
+  <script src="../js/app.js"></script>
+  <script src="../js/cart-page.js"></script>
+</body>
+</html>

@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bulk &amp; Corporate Orders — Mugify</title>
+  <link rel="stylesheet" href="../css/variables.css" />
+  <link rel="stylesheet" href="../css/reset.css" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/responsive.css" />
+</head>
+<body>
+
+  <!-- Top Announcement Bar -->
+  <div class="top-bar">
+    <p>Free 24-Hour Digital Proofing on Bulk &amp; Corporate Orders • Nationwide Delivery in Kenya</p>
+  </div>
+
+  <!-- Navigation Bar -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="../index.html" class="brand-logo">mugify<span>.</span></a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="vessels.html">Shop Vessels</a></li>
+          <li><a href="customize.html">Upload or Design</a></li>
+          <li><a href="bulkorder.html" class="active-nav">Bulk &amp; Corporate</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="login.html" class="btn-login" id="login-btn">Log In</a>
+        <button class="cart-trigger" id="cart-open-btn" aria-label="Open shopping cart">
+          Cart (<span id="cart-count">0</span>)
+        </button>
+        <button
+          class="mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-nav-drawer"
+        >
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav-drawer" id="mobile-nav-drawer" aria-label="Mobile Navigation">
+      <ul>
+        <li><a href="vessels.html" class="mobile-nav-link">Shop Vessels</a></li>
+        <li><a href="customize.html" class="mobile-nav-link">Upload or Design</a></li>
+        <li><a href="bulkorder.html" class="mobile-nav-link">Bulk &amp; Corporate</a></li>
+        <li class="mobile-nav-divider"></li>
+        <li><a href="login.html" class="mobile-nav-link mobile-login-link">Log In / Create Account</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main Bulk & Corporate Workspace -->
+  <main class="bulk-main">
+    <section class="bulk-hero">
+      <div class="container">
+        <span class="vessel-badge" style="position: static;">B2B &amp; Events</span>
+        <h1>Custom Branded Mugs in Bulk</h1>
+        <p class="bulk-lead">
+          Equip your office, conference, wedding, or café with high-gloss custom ceramic mugs. Enjoy automatic volume discounts, free 24-hour digital proofs on WhatsApp, and delivery across Kenya.
+        </p>
+
+        <!-- Volume Discount Tiers -->
+        <div class="bulk-tiers">
+          <div class="bulk-tier-card">
+            <span class="tier-qty">20 – 49 Mugs</span>
+            <strong>10% Off</strong>
+            <p>Ideal for small teams, birthdays &amp; client gifts</p>
+          </div>
+          <div class="bulk-tier-card featured">
+            <span class="tier-qty">50 – 99 Mugs</span>
+            <strong>15% Off</strong>
+            <p>Popular for corporate swag &amp; weddings</p>
+          </div>
+          <div class="bulk-tier-card">
+            <span class="tier-qty">100+ Mugs</span>
+            <strong>22% Off</strong>
+            <p>Best rate for conferences, NGOs &amp; merch</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bulk-workspace">
+      <div class="container">
+        <div class="bulk-grid">
+          <!-- LEFT: Instant Quote Calculator & Brief Form -->
+          <div class="bulk-card">
+            <h2>Request a Bulk Quote</h2>
+            <p class="studio-subtitle">Get an instant estimate below, then send your brief directly to our WhatsApp desk for confirmation.</p>
+
+            <form id="bulk-quote-form" autocomplete="off">
+              <div class="bulk-form-row">
+                <div class="form-group">
+                  <label for="bulk-company">Company / Event Name</label>
+                  <input type="text" id="bulk-company" class="form-control" placeholder="e.g., Savanna Labs Ltd" required />
+                </div>
+                <div class="form-group">
+                  <label for="bulk-contact">Contact Person</label>
+                  <input type="text" id="bulk-contact" class="form-control" placeholder="e.g., Brian Otieno" required />
+                </div>
+              </div>
+
+              <div class="bulk-form-row">
+                <div class="form-group">
+                  <label for="bulk-whatsapp">WhatsApp Number</label>
+                  <input type="tel" id="bulk-whatsapp" class="form-control" placeholder="+254 712 345 678" required />
+                </div>
+                <div class="form-group">
+                  <label for="bulk-deadline">Target Delivery Date (optional)</label>
+                  <input type="date" id="bulk-deadline" class="form-control" />
+                </div>
+              </div>
+
+              <div class="bulk-form-row">
+                <div class="form-group">
+                  <label for="bulk-vessel">Select Vessel</label>
+                  <select id="bulk-vessel" class="form-control"></select>
+                </div>
+                <div class="form-group">
+                  <label for="bulk-qty">Quantity (min. 10)</label>
+                  <input type="number" id="bulk-qty" class="form-control" value="50" min="10" max="5000" required />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="bulk-print-style">Print Coverage</label>
+                <select id="bulk-print-style" class="form-control">
+                  <option value="Logo on Both Sides">Logo on Both Sides</option>
+                  <option value="Logo Left + Slogan Right">Logo Left + Slogan Right</option>
+                  <option value="Full 20cm × 8.5cm Wrap">Full 20cm × 8.5cm Wrap</option>
+                  <option value="Individual Names + Logo">Individual Names + Logo</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="bulk-file-input">Attach Logo / Brand Guide (optional)</label>
+                <div class="dropzone" id="bulk-dropzone">
+                  <input type="file" id="bulk-file-input" accept="image/*,.pdf,.svg,.ai,.eps" multiple hidden />
+                  <div class="dropzone-content">
+                    <span class="dropzone-icon">↑</span>
+                    <strong>Click or drag logo files here</strong>
+                    <span>PNG, JPG, PDF, SVG — we’ll mock up your proof first</span>
+                  </div>
+                </div>
+                <div class="uploaded-list" id="bulk-uploaded-list"></div>
+              </div>
+
+              <div class="form-group">
+                <label for="bulk-notes">Additional Notes (delivery town, packaging, etc.)</label>
+                <textarea
+                  id="bulk-notes"
+                  class="form-control textarea-control"
+                  rows="3"
+                  placeholder="e.g., Individual kraft gift boxes needed, delivery to Westlands, Nairobi..."
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width: 100%;">
+                Send Bulk Quote on WhatsApp
+              </button>
+              <p class="auth-message" id="bulk-feedback" hidden style="margin-top: 1rem;"></p>
+            </form>
+          </div>
+
+          <!-- RIGHT: Live Estimate Summary -->
+          <aside class="bulk-summary-card">
+            <span class="preview-mode-pill">Live Estimate</span>
+            <h3 id="summary-vessel-name">11oz Classic White Ceramic</h3>
+
+            <div class="summary-rows">
+              <div class="summary-row">
+                <span>Standard Unit Price</span>
+                <span id="summary-base-price">KES 500</span>
+              </div>
+              <div class="summary-row">
+                <span>Quantity</span>
+                <strong id="summary-qty">50 mugs</strong>
+              </div>
+              <div class="summary-row">
+                <span>Volume Discount</span>
+                <span class="discount-pill" id="summary-discount">15% off</span>
+              </div>
+              <div class="summary-row">
+                <span>Discounted Unit Price</span>
+                <strong id="summary-unit-final">KES 425</strong>
+              </div>
+            </div>
+
+            <div class="summary-total">
+              <span>Estimated Total</span>
+              <strong id="summary-total">KES 21,250</strong>
+            </div>
+
+            <p class="summary-note">
+              Includes free 24-hour digital proofing on WhatsApp. Final invoice confirms delivery fees and optional individual gift boxes.
+            </p>
+
+            <ul class="bulk-assurances">
+              <li>Dishwasher-safe high-gloss sublimation print</li>
+              <li>Sample mug proof before full batch printing</li>
+              <li>M-Pesa Paybill &amp; corporate invoicing available</li>
+              <li>48–72 hour turnaround for Nairobi orders</li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Slide-Out Shopping Cart Drawer -->
+  <div class="cart-backdrop" id="cart-backdrop" hidden></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping cart" aria-hidden="true">
+    <div class="cart-drawer-header">
+      <h3>Your Mugify Cart</h3>
+      <button type="button" class="cart-close-btn" id="cart-close-btn" aria-label="Close cart">×</button>
+    </div>
+    <div class="cart-items" id="cart-items"></div>
+    <div class="cart-drawer-footer">
+      <div class="cart-subtotal-row">
+        <span>Subtotal</span>
+        <strong id="cart-subtotal">KES 0</strong>
+      </div>
+      <a href="customize.html" class="btn btn-primary" style="width: 100%; text-align: center;">
+        Continue to Studio
+      </a>
+    </div>
+  </aside>
+
+  <script src="../js/products.js"></script>
+  <script src="../js/cart.js"></script>
+  <script src="../js/app.js"></script>
+  <script src="../js/bulkorder.js"></script>
+</body>
+</html>

@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Log In — Mugify</title>
+  <link rel="stylesheet" href="../css/variables.css" />
+  <link rel="stylesheet" href="../css/reset.css" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/responsive.css" />
+</head>
+<body>
+
+  <!-- Top Announcement Bar -->
+  <div class="top-bar">
+    <p>Free 24-Hour Digital Proofing on Custom Designer Briefs • Nationwide Delivery in Kenya</p>
+  </div>
+
+  <!-- Navigation Bar -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="../index.html" class="brand-logo">mugify<span>.</span></a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="vessels.html">Shop Vessels</a></li>
+          <li><a href="customize.html">Upload or Design</a></li>
+          <li><a href="../index.html#corporate">Bulk &amp; Corporate</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="login.html" class="btn-login active-nav" id="login-btn">Log In</a>
+        <button class="cart-trigger" id="cart-open-btn" aria-label="Open shopping cart">
+          Cart (<span id="cart-count">0</span>)
+        </button>
+        <button
+          class="mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-nav-drawer"
+        >
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav-drawer" id="mobile-nav-drawer" aria-label="Mobile Navigation">
+      <ul>
+        <li><a href="vessels.html" class="mobile-nav-link">Shop Vessels</a></li>
+        <li><a href="customize.html" class="mobile-nav-link">Upload or Design</a></li>
+        <li><a href="../index.html#corporate" class="mobile-nav-link">Bulk &amp; Corporate</a></li>
+        <li class="mobile-nav-divider"></li>
+        <li><a href="login.html" class="mobile-nav-link mobile-login-link">Log In / Create Account</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main Auth Workspace -->
+  <main class="auth-main">
+    <section class="auth-section">
+      <div class="container">
+        <div class="auth-shell">
+          <!-- LEFT COLUMN: Brand / Perks Panel -->
+          <div class="auth-aside">
+            <span class="vessel-badge" style="position: static;">Mugify Account</span>
+            <h2>Your custom mugs, proofs &amp; reorders in one place.</h2>
+            <p>Sign in to approve 24-hour digital proofs sent on WhatsApp, save your favorite wrap designs, and reorder corporate batches faster.</p>
+
+            <ul class="auth-perks">
+              <li>Approve or request changes on digital proofs</li>
+              <li>Saved artwork &amp; past vessel orders</li>
+              <li>Instant WhatsApp updates on delivery</li>
+            </ul>
+
+            <a href="customize.html" class="btn btn-outline auth-aside-btn">
+              Start a Custom Mug →
+            </a>
+          </div>
+
+          <!-- RIGHT COLUMN: Login / Sign Up Card -->
+          <div class="auth-card">
+            <!-- Dual Tab Switcher -->
+            <div class="studio-tabs auth-tabs" role="tablist" aria-label="Account access">
+              <button type="button" class="studio-tab active" data-auth-tab="login" role="tab" aria-selected="true">
+                Log In
+              </button>
+              <button type="button" class="studio-tab" data-auth-tab="signup" role="tab" aria-selected="false">
+                Create Account
+              </button>
+            </div>
+
+            <!-- LOG IN FORM -->
+            <form id="login-form" class="auth-form" autocomplete="on">
+              <h1>Welcome back</h1>
+              <p class="studio-subtitle">Sign in with your email or WhatsApp number.</p>
+
+              <div class="form-group">
+                <label for="login-identifier">Email or WhatsApp Number</label>
+                <input
+                  type="text"
+                  id="login-identifier"
+                  class="form-control"
+                  placeholder="you@example.com or +254 712 345 678"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <div class="auth-label-row">
+                  <label for="login-password">Password</label>
+                  <button type="button" class="link-btn" id="forgot-password-btn">Forgot password?</button>
+                </div>
+                <div class="password-field">
+                  <input
+                    type="password"
+                    id="login-password"
+                    class="form-control"
+                    placeholder="Enter your password"
+                    required
+                  />
+                  <button type="button" class="password-toggle" data-toggle="login-password" aria-label="Show password">
+                    Show
+                  </button>
+                </div>
+              </div>
+
+              <label class="auth-checkbox">
+                <input type="checkbox" id="remember-me" checked />
+                <span>Keep me signed in on this device</span>
+              </label>
+
+              <p class="auth-message" id="login-message" hidden></p>
+
+              <button type="submit" class="btn btn-primary auth-submit-btn">
+                Log In to Mugify
+              </button>
+            </form>
+
+            <!-- CREATE ACCOUNT FORM -->
+            <form id="signup-form" class="auth-form" hidden autocomplete="on">
+              <h1>Create your account</h1>
+              <p class="studio-subtitle">Save your designs and get 24-hour proofs faster.</p>
+
+              <div class="form-group">
+                <label for="signup-name">Full Name</label>
+                <input
+                  type="text"
+                  id="signup-name"
+                  class="form-control"
+                  placeholder="e.g., Wanjiku Mwangi"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="signup-whatsapp">WhatsApp Number</label>
+                <input
+                  type="tel"
+                  id="signup-whatsapp"
+                  class="form-control"
+                  placeholder="+254 712 345 678"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="signup-email">Email Address</label>
+                <input
+                  type="email"
+                  id="signup-email"
+                  class="form-control"
+                  placeholder="you@example.com"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="signup-password">Password</label>
+                <div class="password-field">
+                  <input
+                    type="password"
+                    id="signup-password"
+                    class="form-control"
+                    placeholder="At least 6 characters"
+                    minlength="6"
+                    required
+                  />
+                  <button type="button" class="password-toggle" data-toggle="signup-password" aria-label="Show password">
+                    Show
+                  </button>
+                </div>
+              </div>
+
+              <p class="auth-message" id="signup-message" hidden></p>
+
+              <button type="submit" class="btn btn-primary auth-submit-btn">
+                Create Account
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Slide-Out Shopping Cart Drawer -->
+  <div class="cart-backdrop" id="cart-backdrop" hidden></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping cart" aria-hidden="true">
+    <div class="cart-drawer-header">
+      <h3>Your Mugify Cart</h3>
+      <button type="button" class="cart-close-btn" id="cart-close-btn" aria-label="Close cart">×</button>
+    </div>
+    <div class="cart-items" id="cart-items"></div>
+    <div class="cart-drawer-footer">
+      <div class="cart-subtotal-row">
+        <span>Subtotal</span>
+        <strong id="cart-subtotal">KES 0</strong>
+      </div>
+      <a href="customize.html" class="btn btn-primary" style="width: 100%; text-align: center;">
+        Continue to Studio
+      </a>
+    </div>
+  </aside>
+
+  <script src="../js/products.js"></script>
+  <script src="../js/cart.js"></script>
+  <script src="../js/app.js"></script>
+  <script src="../js/login.js"></script>
+</body>
+</html>

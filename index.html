@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mugify — Custom Drinkware &amp; Bespoke Mug Studio</title>
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <!-- Top Announcement Bar (Optional, subtle nod to Kenya delivery & 24h proofing) -->
+  <div class="top-bar">
+    <p>Nationwide Delivery Across Kenya • 24-Hour Digital Proofing on Custom Orders</p>
+  </div>
+
+  <!-- Navigation Bar -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo">mugify<span>.</span></a>
+
+      <!-- Desktop Navigation -->
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="pages/vessels.html">Shop Vessels</a></li>
+          <li><a href="pages/customize.html">Upload or Design</a></li>
+          <li><a href="pages/bulkorder.html">Bulk &amp; Corporate</a></li>
+        </ul>
+      </nav>
+
+      <!-- Right Actions + Mobile Hamburger Toggle -->
+      <div class="nav-actions">
+        <a href="pages/login.html" class="btn-login" id="login-btn">Log In</a>
+        
+        <a href="pages/cart.html" class="cart-trigger" id="cart-open-btn" aria-label="Open shopping cart">
+          Cart (<span id="cart-count">0</span>)
+        </a>
+
+        <button 
+          class="mobile-menu-btn" 
+          id="mobile-menu-btn" 
+          aria-label="Toggle navigation menu" 
+          aria-expanded="false"
+          aria-controls="mobile-nav-drawer"
+        >
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <nav class="mobile-nav-drawer" id="mobile-nav-drawer" aria-label="Mobile Navigation">
+      <ul>
+        <li><a href="#vessels" class="mobile-nav-link">Shop Vessels</a></li>
+        <li><a href="pages/customize.html" class="mobile-nav-link">Upload or Design</a></li>
+        <li><a href="#corporate" class="mobile-nav-link">Bulk &amp; Corporate</a></li>
+        <li class="mobile-nav-divider"></li>
+        <li><a href="pages/login.html" class="mobile-nav-link mobile-login-link">Log In / Track Proofs</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-media">
+        <img 
+          src="assets/images/hero-bg.jpeg" 
+          alt="Woman in a sunlit kitchen holding a custom Mugify ceramic mug" 
+        />
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-text-box">
+          <span class="eyebrow">Custom Drinkware Studio</span>
+          <h1>More than a mug—it’s your canvas.</h1>
+          <p>
+            Upload your print-ready Canva artwork for instant sublimation, or send us your 
+            idea and let Mugify’s designers craft a custom proof for your approval before we print.
+          </p>
+
+          <!-- Dual Action Paths inspired by Mugify + Printful -->
+          <div class="hero-cta-group">
+            <a href="pages/customize.html?mode=upload" class="btn btn-primary">Upload Your Design</a>
+            <a href="pages/customize.html?mode=design" class="btn btn-secondary">Request a Designer</a>
+          </div>
+
+          <div class="hero-trust-badges">
+            <span>✓ Print-Ready Canva &amp; PNG Support</span>
+            <span>✓ 24h Proof Approval</span>
+            <span>✓ 11oz, Magic &amp; Two-Tone Mugs</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+     <!-- Section 2: Informational "How It Works" Overview -->
+    <section class="how-it-works-section" id="how-it-works">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Design It Your Way</span>
+          <h2>Two simple ways to create your custom mug.</h2>
+          <p>
+            Whether you exported a print-ready graphic from Canva or only have a rough idea 
+            in mind, our studio handles every step from digital proof to kiln-pressed finish.
+          </p>
+        </div>
+
+        <!-- Two Informational Path Cards -->
+        <div class="paths-grid">
+          
+          <!-- Path A Card -->
+          <article class="path-card">
+            <div class="path-card-top">
+              <span class="path-badge">Path A • Print-Ready</span>
+              <h3>Upload &amp; Print As-Is</h3>
+              <p>
+                Already created your artwork on Canva, Photoshop, or Illustrator? Send us your 
+                high-resolution file and we’ll print it directly onto your chosen mug with zero alterations.
+              </p>
+              <ul class="path-checklist">
+                <li>Supports Canva PNG, JPG &amp; Print-Ready PDF</li>
+                <li>Full-wrap or front-center placement options</li>
+                <li>Skips design queue for faster dispatch</li>
+              </ul>
+            </div>
+            <a href="pages/customize.html?mode=upload" class="btn btn-secondary full-width">
+              Upload Ready Artwork →
+            </a>
+          </article>
+
+          <!-- Path B Card -->
+          <article class="path-card featured-path">
+            <div class="path-card-top">
+              <span class="path-badge accent-badge">Path B • Bespoke Studio</span>
+              <h3>Mugify Designs For You</h3>
+              <p>
+                No design skills? Share your photos, logo, or gift idea. Our designers craft a 
+                custom layout and send a digital mockup for your approval before anything goes to press.
+              </p>
+              <ul class="path-checklist">
+                <li>24-hour digital mockup sent to your account</li>
+                <li>Unlimited tweaks until you click <strong>Approve</strong></li>
+                <li>Ideal for personalized gifts &amp; corporate branding</li>
+              </ul>
+            </div>
+            <a href="pages/customize.html?mode=design" class="btn btn-primary full-width">
+              Request a Custom Design →
+            </a>
+          </article>
+
+        </div>
+
+        <!-- 3-Step Visual Process Strip -->
+        <div class="process-strip">
+          <div class="process-step">
+            <span class="process-number">01</span>
+            <div>
+              <h4>Pick Your Vessel</h4>
+              <p>Choose from 11oz Classic, Magic Heat-Reveal, Two-Tone, Love-Handle, Spoon, or 15oz Big Mugs.</p>
+            </div>
+          </div>
+          <div class="process-step">
+            <span class="process-number">02</span>
+            <div>
+              <h4>Send Art or Approve Proof</h4>
+              <p>Print-ready files head straight to production; bespoke requests get a 24h proof for your sign-off.</p>
+            </div>
+          </div>
+          <div class="process-step">
+            <span class="process-number">03</span>
+            <div>
+              <h4>Pressed &amp; Delivered</h4>
+              <p>Sublimated with fade-resistant inks and delivered safely to your doorstep anywhere in Kenya.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Section 3: Curated Mug Vessels Showcase -->
+    <section class="vessels-section" id="vessels">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Curated Vessels</span>
+          <h2>Choose your blank canvas.</h2>
+          <p>
+            Every mug is crafted from high-grade, microwave-safe ceramic engineered for crisp, 
+            fade-resistant sublimation. Pick a vessel to start customizing.
+          </p>
+
+          <!-- Category Filter Pills -->
+          <div class="vessel-filters" role="group" aria-label="Filter mug vessels">
+            <button class="filter-pill active" data-filter="all">All Vessels (6)</button>
+            <button class="filter-pill" data-filter="classic">11oz Classics</button>
+            <button class="filter-pill" data-filter="specialty">Specialty &amp; Gifts</button>
+            <button class="filter-pill" data-filter="large">Large Capacity</button>
+          </div>
+        </div>
+
+        <!-- Dynamic Vessel Cards Grid (Populated by js/products.js + js/app.js) -->
+        <div class="vessels-grid" id="vessels-grid"></div>
+
+        <!-- Bottom CTA for Corporate / Bulk Inquiries -->
+        <div class="vessels-footer-note">
+            <a href="pages/vessels.html" class="btn btn-secondary" style="margin-bottom: 1.25rem;">
+                Explore Full Vessel Catalog →
+            </a>
+            <p>Ordering 20+ branded mugs for your office, event, or merch store? <a href="#corporate">Explore bulk &amp; corporate rates →</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4A: Corporate & Bulk Orders -->
+    <section class="corporate-section" id="corporate">
+      <div class="container">
+        <div class="corporate-card">
+          <div class="corporate-content">
+            <span class="eyebrow">Teams, Events &amp; Merch</span>
+            <h2>Ordering 20+ branded mugs for your business?</h2>
+            <p>
+              From office welcome kits and client gifts to retail merch lines, we offer tiered 
+              volume discounts, free digital mockups of your company logo, and tax-compliant invoicing.
+            </p>
+            <ul class="corporate-perks">
+              <li>✓ Tiered bulk pricing starting from 20+ units</li>
+              <li>✓ Dedicated designer proof before production</li>
+              <li>✓ ETR / Tax-compliant invoicing for company accounts</li>
+            </ul>
+            <div class="hero-cta-group" style="margin-bottom: 0;">
+              <a href="pages/bulkorder.html" class="btn btn-primary">Request a Bulk Quote</a>
+              <a href="https://wa.me/254756964006" target="_blank" rel="noopener" class="btn btn-secondary">Chat on WhatsApp</a>
+            </div>
+          </div>
+
+          <div class="corporate-stats">
+            <div class="stat-box">
+              <span class="stat-number">10k+</span>
+              <span class="stat-label">Custom Mugs Printed</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-number">24h</span>
+              <span class="stat-label">Digital Proof Turnaround</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-number">20+</span>
+              <span class="stat-label">Minimum for Bulk Rates</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-number">47</span>
+              <span class="stat-label">Counties Delivered Across Kenya</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4B: Happy Sippers (Testimonials) -->
+    <section class="reviews-section" id="reviews">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Verified Sippers</span>
+          <h2>Trusted for gifts, daily rituals, and teams.</h2>
+          <p>See how customers across Kenya use Mugify to turn Canva designs and gift ideas into daily keepsakes.</p>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="review-quote">
+              “I ordered a two-tone mug with a picture of Aziel for a birthday gift. Seeing the reaction when it was opened was priceless! The print quality is incredibly vibrant.”
+            </p>
+            <div class="review-author">
+              <strong>Elena R.</strong>
+              <span>Two-Tone Personalized Gift</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="review-quote">
+              “The Magic Mug is pure sorcery! It looks sleek matte black on my desk until I pour hot coffee, and the print clarity is unmatched.”
+            </p>
+            <div class="review-author">
+              <strong>Sarah J.</strong>
+              <span>Magic Heat-Reveal Mug</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="review-quote">
+              “We needed 150 branded mugs for our team. The quality was flawless, turnaround was fast, and the tax-compliant invoicing made our accounts department very happy.”
+            </p>
+            <div class="review-author">
+              <strong>David K.</strong>
+              <span>Guardian Nutrition Feeds • Bulk Order</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final Closing Banner -->
+    <section class="closing-cta-section">
+      <div class="container closing-cta-box">
+        <h2>Ready to Mugify your morning?</h2>
+        <p>Upload your print-ready Canva file or send us an idea for a free 24-hour design proof.</p>
+        <div class="hero-cta-group" style="justify-content: center; margin-bottom: 0;">
+          <a href="pages/customize.html?mode=upload" class="btn btn-primary">Upload Ready Artwork</a>
+          <a href="pages/customize.html?mode=design" class="btn btn-secondary">Request a Designer</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand-logo footer-logo">mugify<span>.</span></a>
+        <p>
+          Custom drinkware studio in Kenya. Upload print-ready artwork or collaborate with our 
+          designers for bespoke, fade-resistant ceramic mugs.
+        </p>
+        <div class="footer-contact">
+          <p><strong>Phone / WhatsApp:</strong> +254 756 964 006</p>
+          <p><strong>Email:</strong> support@mugify.co.ke</p>
+          <p><strong>Hours:</strong> Mon – Sat, 9:00 AM – 6:00 PM</p>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <h4>Studio</h4>
+        <ul>
+          <li><a href="#vessels">Shop Vessels</a></li>
+          <li><a href="pages/customize.html?mode=upload">Upload Ready Art</a></li>
+          <li><a href="pages/customize.html?mode=design">Request Custom Design</a></li>
+          <li><a href="#corporate">Corporate &amp; Bulk</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links">
+        <h4>Account &amp; Policies</h4>
+        <ul>
+          <li><a href="pages/login.html">Client Login / Approve Proof</a></li>
+          <li><a href="#">Artwork Guidelines (Canva/PDF)</a></li>
+          <li><a href="#">Delivery &amp; Returns</a></li>
+          <li><a href="#">Privacy &amp; Terms</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Mugify Kenya. All rights reserved.</p>
+    </div>
+  </footer>
+  </main>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
